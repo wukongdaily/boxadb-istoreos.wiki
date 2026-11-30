@@ -19,6 +19,9 @@
 2. 打开「运行时环境」→ **设置一个存储位置**（建议选开机自动挂载的磁盘）
 3. 「运行时环境」→ 运行环境 → **添加 Node.js 24 环境**
 
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/60fe6fb4-c4e7-46bc-977f-29bc259b61e7" />
+
+
 完成后回到盒子助手，服务会自动使用这个 Node.js 24。
 
 ## 界面会分层引导
